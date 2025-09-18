@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>latihan 1 html</title>
+    </head>
+    <body>
+        <form action="#">
+            <fieldset> <legend>Akun</legend>
+            <!-- Tanpa Label -->
+            Username: <input type="text" name="username" /><br />
+
+            <!-- Dengan Label -->
+             <label for="password">Password:</label>
+             <input type="password" id="password" name="password"/><br />
+
+            <!-- Versi 1 tombol pakai input -->
+             <label for="konfirmasi password">Konfirmasi Password:</label>
+             <input type="konfirmasi password" id="konfirmasi password" name="konfirmasi password"/><br />
+                          
+             <!-- Versi 2 tombol pakai input -->
+              <input type ="submit" value="Daftar">
+
+            <!-- Versi 3 tombol pakai button -->
+            <button type="Reset">Reset</button>
+
+            </fieldset>
+        </form>
+        <form action="#">
+        <fieldset> <legend>Data</legend>
+        <table>
+            <tr>
+                <td><label for="nama">Nama Lengkap : </label></td>
+                <td><input type="text" id="nama" name="nama" /></td>
+            </tr>
+            <tr>
+                <td><label for="jk">Jenis Kelamin : </label></td>
+                <td>
+                    <input type="radio" id="laki" name="jk" value="laki" />
+                    <label for="laki">Laki-laki</label><br />
+                    <input type="radio" id="perempuan" name="jk" value="perempuan" />
+                    <label for="perempuan">Perempuan</label><br />
+                </td>
+            </tr>
+            <tr>
+                <td><label for="iyd">Informasi Yang Disukai : </label></td>
+                <td>
+                    <input type="checkbox" id="olahraga" name="iyd" value="olahraga" />
+                    <label for="olahraga">Olahraga</label><br />
+                    <input type="checkbox" id="Traveling" name="iyd" value="Traveling" />
+                    <label for="Traveling">Traveling</label><br />
+                    <input type="checkbox" id="Kesehatan" name="iyd" value="Kesehatan" />
+                    <label for="Kesehatan">Kesehatan</label><br />
+                </td>
+            </tr>
+        </table>
+
+
+
+
+
+
+
+
+        </fieldset>
+        </form>
+    </body>
+</html>
